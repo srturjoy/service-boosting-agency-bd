@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* ========================================================================== */
+/* Continuous Floating & Traveling Digital Particle Animations (CSS)           */
+/* ========================================================================== */
+
+/* Left-to-Right slow continuous drift with vertical wave */
+@keyframes particleDriftLTR {
+  0% {
+    transform: translateX(0) translateY(0) scale(0.9);
+    opacity: 0.2;
+  }
+  25% {
+    transform: translateX(30vw) translateY(-14px) scale(1.1);
+    opacity: 0.75;
+  }
+  50% {
+    transform: translateX(60vw) translateY(8px) scale(1);
+    opacity: 0.6;
+  }
+  75% {
+    transform: translateX(85vw) translateY(-10px) scale(1.15);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateX(115vw) translateY(0) scale(0.9);
+    opacity: 0.15;
+  }
+}
+
+/* Right-to-Left slow continuous drift with vertical wave */
+@keyframes particleDriftRTL {
+  0% {
+    transform: translateX(0) translateY(0) scale(0.95);
+    opacity: 0.2;
+  }
+  25% {
+    transform: translateX(-30vw) translateY(12px) scale(1.05);
+    opacity: 0.7;
+  }
+  50% {
+    transform: translateX(-60vw) translateY(-8px) scale(0.95);
+    opacity: 0.55;
+  }
+  75% {
+    transform: translateX(-85vw) translateY(10px) scale(1.1);
+    opacity: 0.75;
+  }
+  100% {
+    transform: translateX(-115vw) translateY(0) scale(0.95);
+    opacity: 0.15;
+  }
+}
+
+/* Ambient Floating Micro-Pulse */
+@keyframes particleAmbientPulse {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translateY(-10px) scale(1.25);
+    opacity: 0.9;
+  }
+}
+
+/* Smooth Blinking Cursor for Typewriter */
+@keyframes cursorBlink {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+}
+
+.animate-particle-ltr {
+  animation: particleDriftLTR var(--duration, 35s) linear infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+.animate-particle-rtl {
+  animation: particleDriftRTL var(--duration, 40s) linear infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+.animate-particle-pulse {
+  animation: particleAmbientPulse var(--duration, 6s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+.animate-cursor-blink {
+  animation: cursorBlink 0.9s infinite ease-in-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-particle-ltr,
+  .animate-particle-rtl,
+  .animate-particle-pulse {
+    animation: none !important;
+  }
+}
+
+/* Premium Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070b14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #06b6d4;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Boosting Agency BD",
+  "description": "Official service catalog and digital marketing solutions portal for Boosting Agency BD in Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
