@@ -89,6 +89,8 @@ export const ServicePage: React.FC<ServicePageProps> = ({
       'email': 'turjoy144@gmail.com',
       'address': {
         '@type': 'PostalAddress',
+        'streetAddress': 'Mirpur-2',
+        'addressLocality': 'Dhaka',
         'addressCountry': 'BD',
       },
     },

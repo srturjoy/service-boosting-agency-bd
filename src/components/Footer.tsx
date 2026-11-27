@@ -217,7 +217,11 @@ export const Footer: React.FC<FooterProps> = ({
 
               <div className="flex items-start gap-2.5 p-2 text-slate-300 font-medium">
                 <MapPin className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
-                <span>Dhaka, Bangladesh — Serving nationwide & global clients</span>
+                <span>
+                  {lang === 'bn'
+                    ? 'মিরপুর-২, ঢাকা, বাংলাদেশ — সারা দেশে ও গ্লোবাল ক্লায়েন্টদের সেবা দিচ্ছি'
+                    : 'Mirpur-2, Dhaka, Bangladesh — Serving nationwide & global clients'}
+                </span>
               </div>
             </div>
           </div>
